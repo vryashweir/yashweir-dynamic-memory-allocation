@@ -1,0 +1,121 @@
+//malloc
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+ int *ptr;
+ int n=5;
+ int i;
+ ptr=(int*)malloc(5*sizeof(int));
+ if(ptr==NULL)
+    {
+     printf("memory allocation failed");
+     return 1;
+    }
+ printf("enter the numbers:\n");
+ for(i=0;i<5;i++)
+ {
+    scanf("%d",&ptr[i]);
+
+ }
+ printf("\n");
+ for(i=0;i<5;i++)
+ {
+
+
+  printf("%d\n",ptr[i]);
+ }
+
+
+printf("size of pointer is:%d\n",sizeof(ptr));
+
+
+ free(ptr);
+ return 0;
+//calloc
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+ int *ptr;
+ int n=5;
+ int i;
+ ptr=(int*)calloc(5,sizeof(int));
+ if(ptr==NULL)
+    {
+     printf("memory allocation failed");
+     return 1;
+    }
+ printf("enter the numbers:\n");
+ for(i=0;i<5;i++)
+ {
+    scanf("%d",&ptr[i]);
+
+ }
+ printf("\n");
+ for(i=0;i<5;i++)
+ {
+
+
+  printf("%d\n",ptr[i]);
+ }
+
+
+printf("size of pointer is:%d\n",sizeof(ptr));
+
+
+ free(ptr);
+ return 0;
+}
+
+//realloc
+#include <stdio.h>
+#include <stdlib.h>
+int main()
+{
+ int *ptr;
+ int n=5;
+ int m=2;
+ int i;
+ ptr=(int*)malloc(5*sizeof(int));
+ if(ptr==NULL)
+    {
+     printf("memory allocation failed");
+     return 1;
+    }
+ printf("enter the numbers:\n");
+ for(i=0;i<5;i++)
+ {
+    scanf("%d",&ptr[i]);
+
+ }
+ printf("\n");
+ ptr=(int*)realloc(ptr,7*sizeof(int));
+ printf("enter two numbers:\n");
+ for(i=0;i<m;i++)
+ {
+  scanf("%d",&ptr[n+i]);
+ }
+ if(ptr==NULL)
+ {
+     printf("memory allocation falied");
+     return 1;
+ }
+ for(i=0;i<7;i++)
+ {
+
+
+  printf("%d\n",ptr[i]);
+ }
+
+
+printf("size of pointer is:%d\n",sizeof(ptr));
+
+
+ free(ptr);
+ return 0;
+}
+
+
+}
+
